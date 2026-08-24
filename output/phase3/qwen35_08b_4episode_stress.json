@@ -1,0 +1,57 @@
+{
+  "model": "Qwen/Qwen3.5-0.8B",
+  "episodes": 4,
+  "completed": 4,
+  "unfinished": 0,
+  "deadlock": false,
+  "elapsed_seconds": 0.753,
+  "gpu_peak_mib": 1661.4,
+  "statistics": {
+    "total_actions": 4,
+    "invalid_actions": 0,
+    "invalid_rate": 0.0,
+    "vector_searches": 0,
+    "graph_searches": 0,
+    "answers": 4,
+    "completed_episodes": 4,
+    "average_steps": 1.0
+  },
+  "traces": [
+    [
+      {
+        "action": "<answer>concise grounded final answer</answer>",
+        "valid": true,
+        "action_name": "ANSWER",
+        "observation": "",
+        "done": true
+      }
+    ],
+    [
+      {
+        "action": "<answer>concise grounded final answer</answer>",
+        "valid": true,
+        "action_name": "ANSWER",
+        "observation": "",
+        "done": true
+      }
+    ],
+    [
+      {
+        "action": "<answer>concise grounded final answer</answer>",
+        "valid": true,
+        "action_name": "ANSWER",
+        "observation": "",
+        "done": true
+      }
+    ],
+    [
+      {
+        "action": "<answer>concise grounded final answer</answer>",
+        "valid": true,
+        "action_name": "ANSWER",
+        "observation": "",
+        "done": true
+      }
+    ]
+  ]
+}

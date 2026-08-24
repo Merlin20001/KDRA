@@ -1,0 +1,31 @@
+{
+  "source": "data\\attention.txt",
+  "paper_count": 1,
+  "chunk_count": 3,
+  "node_count": 5,
+  "edge_count": 6,
+  "vector_top_fingerprints": [
+    "774e2b76ee98b3b4",
+    "bbc729a3e28d4450",
+    "1397c10106bc1d79"
+  ],
+  "vector_top_scores": [
+    0.810224,
+    0.734254,
+    0.63263
+  ],
+  "vector_model_device": "cuda:0",
+  "graph_observation": "KG Connections for 'attention.txt':\n- has relation [EdgeType.EVALUATED_ON] with -> dataset:standarddataset\n- has relation [EdgeType.RELATED_TO] with -> dataset:standarddataset\n- has relation [EdgeType.REPORTS] with -> attention.txt_metric_0\n- has relation [EdgeType.REPORTS] with -> attention.txt_metric_1\n- has relation [EdgeType.USES] with -> method:bytenet",
+  "fresh_process_vector_state": {
+    "fresh_process_result_count": 0,
+    "persistent_index_available": false
+  },
+  "timings": {
+    "ingest_ms": 0.528,
+    "dummy_extract_ms": 0.576,
+    "graph_build_ms": 640.584,
+    "vector_index_and_query_ms": 235.267,
+    "graph_query_ms": 0.029
+  },
+  "temporary_output_only": true
+}
