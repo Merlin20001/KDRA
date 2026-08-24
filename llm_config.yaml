@@ -3,13 +3,13 @@
 # Supported providers: OpenAI, DeepSeek, etc. (any OpenAI-compatible API)
 
 # The API Key for your LLM provider
-api_key: "sk-a946128d10f14fec81500b58561efd8e"
+api_key: "sk-5cd42d786a4d492fac31a5df98f4cd62"
 
 # The Base URL for the API (optional, defaults to OpenAI's standard URL)
 # For DeepSeek, use: https://api.deepseek.com/v1
 # For LocalAI/Ollama, use: http://localhost:8080/v1
-base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+base_url: https://api.deepseek.com
 
 # The model name to use
 # Examples: gpt-4o, gpt-3.5-turbo, deepseek-chat
-model_name: "qwen-plus"
+model_name: "deepseek-v4-flash"
